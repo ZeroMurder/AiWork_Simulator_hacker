@@ -1,0 +1,56 @@
+@font-face {
+  font-family: 'Orbitron';
+  font-weight: 900;
+  font-display: swap;
+  src: url('@fontsource/orbitron/files/orbitron-latin-900-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Russo One';
+  font-display: swap;
+  src: url('@fontsource/russo-one/files/russo-one-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Russo One';
+  font-display: swap;
+  src: url('@fontsource/russo-one/files/russo-one-cyrillic-400-normal.woff2') format('woff2');
+  unicode-range: U+0400-052F;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-display: swap;
+  font-weight: 500;
+  src: url('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-display: swap;
+  font-weight: 500;
+  src: url('@fontsource/jetbrains-mono/files/jetbrains-mono-cyrillic-500-normal.woff2') format('woff2');
+  unicode-range: U+0400-052F;
+}
+@font-face {
+  font-family: 'Exo 2';
+  font-display: swap;
+  font-weight: 500;
+  src: url('@fontsource/exo-2/files/exo-2-latin-500-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Exo 2';
+  font-display: swap;
+  font-weight: 500;
+  src: url('@fontsource/exo-2/files/exo-2-cyrillic-500-normal.woff2') format('woff2');
+  unicode-range: U+0400-052F;
+}
+@font-face {
+  font-family: 'Exo 2';
+  font-display: swap;
+  font-weight: 700;
+  src: url('@fontsource/exo-2/files/exo-2-latin-700-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Exo 2';
+  font-display: swap;
+  font-weight: 700;
+  src: url('@fontsource/exo-2/files/exo-2-cyrillic-700-normal.woff2') format('woff2');
+  unicode-range: U+0400-052F;
+}

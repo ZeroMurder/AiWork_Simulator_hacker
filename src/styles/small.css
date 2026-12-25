@@ -1,0 +1,223 @@
+@media (min-width: 1900px) {
+  .game-screen { --side: 380px; }
+}
+@media (max-width: 1180px) {
+  .signature { display: none; }
+  .game-screen { --side: 270px; --pad-side: 16px; --pad: 18px; }
+  .sidebar { --status-width: 35%; }
+  .side-heading { gap: 10px; }
+  .header-right { gap: 5px; }
+  .brand > img { width: 55px; }
+  .attack-form { grid-template-columns: 1fr 180px; }
+  .mission-caption { font-size: 13px; }
+  .ability-key { left: 5px; top: 5px; width: 16px; height: 16px; border: 0; background: none; }
+  .ability-lock { right: 6px; top: 7px; width: 13px; }
+  .pin-label { font-size: 10px; padding: 3px 5px; }
+  .map-controls { right: 14px; }
+  .ability-level { top: 6px; right: 6px; font-size: 9px; }
+}
+@media (max-width: 1020px) {
+  .input-target { display: none; }
+  .header-left { gap: 14px; }
+  .shop-launch { padding-inline: 12px; gap: 9px; }
+  .balance { font-size: 16px; gap: 6px; }
+  .balance svg { width: 21px; }
+  .brand-top { font-size: 19px; }
+  .brand > img { width: 50px; }
+  .header-right .divider { margin-inline: 0; }
+  .map-name h2 { font-size: 13px; }
+  .map-name { gap: 7px; }
+  .ability-name { letter-spacing: .02em; font-size: 12px; }
+  .map-top { padding-top: 12px; }
+}
+@media (max-width: 935px), (max-width: 1180px) and (orientation: portrait) {
+  .game-screen { --side: 310px; --pad-side: 19px; --ability: clamp(102px, 13dvh, 145px); }
+  .game-body { grid-template-columns: minmax(0, 1fr); }
+  .sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 32;
+    width: min(93vw, var(--side));
+    transition: transform .23s ease, visibility .23s;
+    transform: translateX(-102%);
+    visibility: hidden;
+  }
+  .sidebar.open { transform: translateX(0); visibility: visible; }
+  .sidebar .drawer-close { display: grid; width: 32px; height: 32px; }
+  .drawer-cover { display: block; position: fixed; inset: 0; background-color: #06040ad4; backdrop-filter: blur(4px); z-index: 30; }
+  .table-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 34px;
+    padding: 0 12px;
+    border: 1px solid #68232d;
+    pointer-events: auto;
+    background: #170b1199;
+    border-radius: 5px;
+    font: 400 13px var(--font-title);
+    text-transform: uppercase;
+    letter-spacing: .04em;
+  }
+  .table-toggle svg { color: var(--red); }
+  .map-name { display: none; }
+  .header-bar { padding-inline: 16px; }
+  .header-left { gap: 12px; }
+  .header-right { gap: 0; }
+  .header-right .divider { display: none; }
+  .header-right button { width: 37px; }
+  .shop-launch { height: 39px; }
+  .header-bar .shop-launch span { display: none; }
+}
+@media (max-width: 700px) {
+  .game-screen { --header: 62px; --gap: 12px; --pad-y: 13px; --pad: 14px; --form: 48px; }
+  .header-right .help-button, .header-right .full-button { display: none; }
+  .brand-top { font-size: clamp(13px, 3.3vw, 18px); }
+  .brand h1 { gap: 4px; }
+  .brand-bottom { font-size: 8px; letter-spacing: .46em; }
+  .brand-bottom i::after { width: 12px; height: 5px; top: -2px; background-size: 5px; }
+  .brand > img { width: 41px; }
+  .header-bar { padding-inline: 11px; }
+  .header-bar .balance { font-size: 14px; }
+  .header-bar .balance svg { width: 18px; }
+  .header-left { gap: 9px; }
+  .header-right button { width: 36px; }
+  .shop-launch { width: 36px; height: 36px; padding: 0; }
+  .shop-launch svg { width: 18px; }
+  .abilities { gap: 7px; }
+  .ability-key { display: none; }
+  .attack-form { grid-template-columns: 1fr 151px; gap: 10px; }
+  .attack-button { font-size: 13px; gap: 7px; letter-spacing: .04em; }
+  .attack-button svg { width: 19px; }
+  .address-input { padding-inline: 10px; gap: 7px; }
+  .address-input input { font-size: 13px; }
+  .address-input > svg { width: 20px; }
+  .estimate { display: none; }
+  .ability-name { font-size: 11px; }
+  .news-strip { height: 52px; font-size: 13px; gap: 12px; }
+  .news-mark { padding-right: 11px; font-size: 12px; gap: 6px; }
+  .news-mark svg { width: 20px; }
+  .news-window > span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; white-space: normal; line-height: 1.32; }
+  .notice { max-width: 87%; font-size: 14px; }
+  .ability-tooltip { display: none; }
+}
+@media (max-width: 580px) {
+  .game-screen { --header: 60px; --pad: 12px; --pad-y: 12px; --ability: clamp(84px, 11.1dvh, 114px); --form: 47px; --gap: 10px; }
+  .header-bar { grid-template-columns: auto 1fr auto; }
+  .header-bar .brand { grid-column: 1; grid-row: 1; gap: 3px; }
+  .header-bar .brand-top { font-size: clamp(11.7px, 3.5vw, 16.2px); }
+  .header-bar .brand > img { width: clamp(32px, 9.2vw, 45px); }
+  .header-bar .brand-bottom { font-size: clamp(7px, 1.8vw, 9px); }
+  .header-left { grid-column: 2; justify-content: flex-start; margin-right: 8px; flex-direction: row-reverse; }
+  .header-right { grid-column: 3; }
+  .header-right .sound-button { display: none; }
+  .header-right button { width: 29px; }
+  .header-bar .balance { font-size: clamp(12px, 3.4vw, 15px); gap: 3px; }
+  .header-bar .balance svg { width: 16px; }
+  .shop-launch { width: 33px; height: 33px; }
+  .shop-launch svg { width: 17px; }
+  .table-toggle { min-height: 32px; gap: 6px; padding-inline: 9px; font-size: 12px; }
+  .time-controls { gap: 9px; }
+  .time-controls time { font-size: 12px; gap: 5px; }
+  .time-controls time svg { width: 15px; }
+  .speed-buttons button { height: 30px; width: clamp(29px, 8.4vw, 38px); font-size: 12px; }
+  .map-controls { flex-direction: row; gap: 6px; right: var(--pad); --control-width: 31px; }
+  .map-controls > div { display: flex; }
+  .map-controls div button + button { border-top: none; border-left: 1px solid #4a2530; }
+  .map-controls svg { width: 16px; }
+  .infection-count { font-size: 12px; gap: 4px; bottom: calc(var(--pad-y) + 6px); }
+  .infection-count svg { width: 18px; }
+  .pin-label { font-size: 9px; padding: 2px 4px; }
+  .pin-dot { width: 11px; height: 11px; }
+  .pin-dot::after { width: 5px; height: 5px; }
+  .pin-locked .pin-dot { width: 9px; height: 9px; }
+  .pin-locked .pin-dot::after { width: 3px; height: 3px; }
+  .pin.focused .pin-label { gap: 3px; }
+  .pin-city { font-size: 12px; }
+  .pin { scale: .95; }
+  .news-strip { height: 50px; gap: 10px; }
+  .news-mark { font-size: 0; padding-right: 9px; gap: 0; border-color: #7a1c29; }
+  .news-mark svg { width: 22px; }
+  .news-archive { width: 16px; }
+  .command-deck { grid-template-rows: calc(var(--ability) * 2 + 8px) var(--form); }
+  .abilities { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: var(--ability) var(--ability); gap: 8px; }
+  .ability-inner { padding: 5px 0 8px; }
+  .ability-art { height: calc(var(--ability) * .65); }
+  .ability-name { font-size: clamp(11px, 3vw, 14px); letter-spacing: .048em; }
+  .attack-form { grid-template-columns: minmax(0, 1fr) minmax(119px, 34%); gap: 8px; }
+  .attack-button { font-size: clamp(11px, 2.92vw, 14px); }
+  .attack-button svg { width: 16px; }
+  .address-input input { font-size: clamp(12px, 3.15vw, 15px); }
+  .address-input input:focus { font-size: 16px; }
+  .address-input input::placeholder { font-size: clamp(11px, 3.15vw, 15px); }
+  .address-input > svg { width: 17px; }
+  .address-input { gap: 6px; }
+  .address-input button { padding: 1px; }
+  .address-input button svg { width: 15px; }
+  .notice { width: max-content; max-width: 94%; bottom: 53px; }
+}
+@media (max-width: 370px) {
+  .infection-count small { position: absolute; left: -3px; top: -24px; }
+  .header-bar { padding-inline: 7px; }
+  .header-left { margin-right: 4px; gap: 5px; }
+  .header-bar .brand > img { width: 29px; }
+  .header-bar .brand-top { font-size: 11px; }
+  .time-controls time svg { display: none; }
+  .attack-button svg { display: none; }
+  .attack-form { grid-template-columns: minmax(0, 1fr) 100px; }
+  .address-input { padding-inline: 7px; }
+}
+@media (max-height: 730px) and (min-width: 581px) {
+  .game-screen { min-height: 560px; --header: 62px; --ability: 95px; --pad-y: 13px; --gap: 12px; --form: 45px; }
+  .brand > img { width: 51px; }
+  .brand-top { font-size: clamp(18px, 1.8vw, 24px); }
+  .side-heading { height: 49px; }
+  .node-row { height: var(--row-height, 37px); }
+  .news-strip { height: 41px; }
+  .map-top { padding-top: 11px; }
+}
+@media (min-width: 581px) and (max-width: 935px) and (max-height: 560px) {
+  .game-screen { --header: 48px; --pad: 10px; --pad-y: 8px; --gap: 8px; --form: 37px; min-height: 320px; }
+  .header-bar .brand > img { width: 39px; }
+  .header-bar .brand-top { font-size: 15px; }
+  .brand h1 { gap: 4px; }
+  .brand-bottom { font-size: 8px; }
+  .shop-launch { width: 35px; height: 32px; }
+  .shop-launch svg { width: 18px; }
+  .game-main { grid-template-columns: 1fr clamp(218px, 32vw, 295px); grid-template-rows: 1fr auto; }
+  .command-deck { grid-area: 1 / 2 / -1 / 3; grid-template-rows: 1fr calc(2 * var(--form) + 8px); padding: 9px; border-left: 1px solid var(--line); }
+  .abilities { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(2, 1fr); gap: 6px; }
+  .ability-inner { padding: 0; justify-content: center; gap: 6px; }
+  .ability-name { font-size: 10.5px; letter-spacing: normal; }
+  .ability:nth-child(3) .ability-name { font-size: clamp(9px, 1.3vw, 10.5px); letter-spacing: -.025em; }
+  .ability-art { height: clamp(36px, 13dvh, 63px); width: 76%; }
+  .ability-key, .ability-tooltip, .estimate { display: none; }
+  .ability-lock { top: 4px; right: 4px; width: 11px; height: 11px; }
+  .attack-form { grid-template-columns: 1fr; grid-template-rows: var(--form) var(--form); gap: 8px; }
+  .address-input { gap: 6px; padding-inline: 8px; }
+  .address-input input { font-size: clamp(10.8px, 1.6vw, 12px); }
+  .address-input > svg { width: 17px; }
+  .attack-button { font-size: 14px; }
+  .attack-button svg { width: 17px; }
+  .map-top { padding-top: 8px; }
+  .table-toggle { font-size: 11px; min-height: 28px; padding: 0 8px; }
+  .time-controls { gap: 8px; }
+  .time-controls time { font-size: 11px; }
+  .speed-buttons button { width: 29px; height: 25px; font-size: 11px; }
+  .map-controls { --control-width: 26px; flex-direction: row; gap: 6px; right: 9px; }
+  .map-controls > div { display: flex; }
+  .map-controls div button + button { border-top: none; border-left: 1px solid #4a2530; }
+  .map-controls svg, .infection-count svg { width: 15px; }
+  .infection-count { font-size: 11px; gap: 4px; }
+  .infection-count small { font-size: 10px; }
+  .notice { bottom: 36px; font-size: 12px; padding: 7px 10px; max-width: 95%; }
+  .news-strip { font-size: 12.5px; gap: 9px; }
+  .news-window > span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; white-space: normal; line-height: 1.28; }
+  .news-mark { font-size: 0; padding-right: 8px; gap: 0; }
+  .mission { gap: 5px; }
+  .side-heading { height: 40px; }
+  .table-header { height: 25px; }
+  .pin-dot { width: 11px; height: 11px; }
+  .pin-label { font-size: 8px; }
+}
