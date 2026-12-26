@@ -26,9 +26,9 @@
   <tbody>
     <tr>
       <td>
-        <a href="./Game.png">
-          <img src="./number1.png" alt="Number work 1" width="300" loading="lazy">
-          <b>Number work 1</b>
+        <a href="./Start_Game.png">
+          <img src="./Start_Game.png" alt="Game" width="300" loading="lazy">
+          <b>Game</b>
         </a>
       </td>
       <td>
